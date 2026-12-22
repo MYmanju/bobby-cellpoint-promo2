@@ -155,7 +155,7 @@ export function buildShots() {
 
   // ── 6 · second-hand phones at great prices ───────────────────────────────
   {
-    const st = cut(5), show4 = Wd('second', 5) - st;
+    const st = cut(5), show4 = Wd('second', 4) - st;
     add({ id: 'S06', at: st, cam: [540, 800], zoom: 0.15, note: 'stack of phones with price tag',
       draw(lt) {
         K.shop();
