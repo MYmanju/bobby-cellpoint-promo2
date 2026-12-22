@@ -14,7 +14,7 @@ export function buildShots() {
 
   // ── 1 · HOOK: shop assistant greets with phone in hand ─────────────────────
   {
-    const st = cut(0);
+    const st = cut(0), show = Wd('Vetlapalem', 0) - st;
     add({ id: 'S01', at: st, cam: [540, 800], zoom: 0.06, note: 'shop interior, assistant holds phone',
       draw(lt) {
         K.shop();
@@ -33,7 +33,7 @@ export function buildShots() {
 
   // ── 2 · MAIN ROAD sign appears ───────────────────────────────────────────
   {
-    const st = cut(1), show = Wd('main', 1) - st;
+    const st = cut(1), show = Wd('Main', 1) - st;
     add({ id: 'S02', at: st, cam: [540, 900], zoom: 0.12, note: 'main road sign appears',
       draw(lt) {
         K.shop();
@@ -119,7 +119,7 @@ export function buildShots() {
 
   // ── 5 · swap old phone for new (phone exchange) ─────────────────────────
   {
-    const st = cut(4), show3 = Wd('swap', 4) - st;
+    const st = cut(4), show3 = Wd('Swap', 4) - st;
     add({ id: 'S05', at: st, cam: [540, 800], zoom: 0.12, note: 'old phone and new phone side by side',
       draw(lt) {
         K.shop();
@@ -155,7 +155,7 @@ export function buildShots() {
 
   // ── 6 · second-hand phones at great prices ───────────────────────────────
   {
-    const st = cut(5), show4 = Wd('second', 4) - st;
+    const st = cut(4), show4 = Wd('second-hand', 4) - st;
     add({ id: 'S06', at: st, cam: [540, 800], zoom: 0.15, note: 'stack of phones with price tag',
       draw(lt) {
         K.shop();
@@ -184,7 +184,7 @@ export function buildShots() {
 
   // ── 7 · phone accessories (accessory icons line) ────────────────────────
   {
-    const st = cut(6);
+    const st = cut(5);
     add({ id: 'S07', at: st, cam: [540, 800], zoom: 0.08, note: 'accessories displayed',
       draw(lt) {
         K.shop();
@@ -214,7 +214,7 @@ export function buildShots() {
 
   // ── 8 · follow us on Instagram, YouTube, Facebook ───────────────────────
   {
-    const st = cut(7), show5 = Wd('social', 7) - st;
+    const st = cut(6), show5 = Wd('Instagram', 6) - st;
     add({ id: 'S08', at: st, cam: [540, 800], zoom: 0.12, note: 'social media icons appear',
       draw(lt) {
         K.shop();
@@ -244,7 +244,7 @@ export function buildShots() {
 
   // ── 9 · share to 3 friends, discount & gifts ─────────────────────────────
   {
-    const st = cut(8), show6 = Wd('discount', 8) - st;
+    const st = cut(7), show6 = Wd('discount', 7) - st;
     add({ id: 'S09', at: st, cam: [540, 800], zoom: 0.15, note: 'gift box and discount tag',
       draw(lt) {
         K.shop();
@@ -282,7 +282,7 @@ export function buildShots() {
 
   // ── 10 · visit us at Bobby Cell Point, Vetlapalem Main Road ──────────────
   {
-    const st = cut(9), show7 = Wd('visit', 9) - st;
+    const st = cut(8), show7 = Wd('Visit', 8) - st;
     add({ id: 'S10', at: st, cam: [540, 800], zoom: 0.12, note: 'shop name and address on sign',
       draw(lt) {
         K.shop();
@@ -312,7 +312,7 @@ export function buildShots() {
 
   // ── 11 · your phone problems? we solve them (final punchline) ───────────
   {
-    const st = cut(10);
+    const st = cut(9);
     add({ id: 'S11', at: st, cam: [540, 800], zoom: 0.08, note: 'assistant with phone, confident look',
       draw(lt) {
         K.shop();
