@@ -1,0 +1,14 @@
+# Build outputs
+data/
+renders/
+review/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

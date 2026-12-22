@@ -1,0 +1,24 @@
+{
+  "title": "Bobby Cell Point - Your One Stop Phone Shop",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "sources": [
+    "Business promo for Bobby Cell Point Vetlapalem - Mobile repairs, second-hand phones, phone exchange, accessories"
+  ],
+  "lines": [
+    { "text": "Looking for the best phone shop in Vetlapalem?", "caps": "LOOKING FOR THE *BEST | PHONE SHOP | IN VETLAPALEM?" },
+    { "text": "Welcome to Bobby Cell Point on Main Road!", "caps": "WELCOME TO BOBBY *CELL POINT | ON MAIN ROAD!" },
+    { "text": "We fix all your mobile problems fast.", "caps": "WE FIX ALL YOUR *MOBILE | PROBLEMS FAST" },
+    { "text": "Screen cracks, battery issues, software problems - we handle it all.", "caps": "SCREEN CRACKS | BATTERY ISSUES | SOFTWARE | WE HANDLE IT ALL" },
+    { "text": "Swap your old phone for a new one, or buy second-hand phones at great prices.", "caps": "SWAP YOUR *OLD PHONE | FOR A NEW ONE | OR BUY *SECOND-HAND" },
+    { "text": "We also have all the phone accessories you need.", "caps": "WE ALSO HAVE ALL THE *PHONE | ACCESSORIES | YOU NEED" },
+    { "text": "Follow us on Instagram, YouTube and Facebook!", "caps": "FOLLOW US ON *INSTAGRAM | YOUTUBE | AND FACEBOOK!" },
+    { "text": "Share this video to 3 friends and get a discount + best gifts!", "caps": "SHARE TO *3 FRIENDS | GET DISCOUNT | AND BEST GIFTS!" },
+    { "text": "Visit us at Bobby Cell Point, Vetlapalem Main Road!", "caps": "VISIT US AT BOBBY *CELL POINT | VETLAPALEM MAIN ROAD!" },
+    { "text": "Your phone problems? We solve them.", "caps": "YOUR PHONE *PROBLEMS? | WE SOLVE THEM" }
+  ]
+}
